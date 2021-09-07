@@ -1,34 +1,36 @@
-| # | GL Name | GL Acquisition Method | GL Release | JP Name | JP Acquisition Method | JP Release Date |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | “Leave it to me!” | FUN Scratch: March 2020 | 03/17/2020 | 01「任せろ！」| FUN Scratch: - | - |
-| 02 |  |  |  |  |  |  |
-| 03 |  |  |  |  |  |  |
-| 04 |  |  |  |  |  |  |
-| 05 |  |  |  |  |  |  |
-| 06 |  |  |  |  |  |  |
-| 07 |  |  |  |  |  |  |
-| 08 |  |  |  |  |  |  |
-| 09 |  |  |  |  |  |  |
+notes: stopped at SG: fallen heroes, only global displayed atm
+
+| # | GL Name | GL Acquisition Method | GL Release | JP Name | JP Acquisition Method | JP Release Date | Marketable? (y/n) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | “Leave it to me!” | FUN Scratch: [March 2020](https://pso2.com/news/scratch-tickets/funmarch2020), [April 2020 - Part 1](https://pso2.com/news/scratch-tickets/funapril2020part1) | 03/17/2020, 03/31/2020 | 01「任せろ！」 | FUN Scratch: - | - | y |
+| 02 | Deny | FUN Scratch: [April 2020 - Part 1](https://pso2.com/news/scratch-tickets/funapril2020part1), [April 2020 - Part 2](https://pso2.com/news/scratch-tickets/funapril2020part2) | 03/31/2020, 04/14/2020 | 02「イヤイヤ」 |  |  | y |
+| 03 | Under the Weather | FUN Scratch: [April 2020 - Part 2](https://pso2.com/news/scratch-tickets/funapril2020part2), [April 2020 - Part 3](https://pso2.com/news/scratch-tickets/funapril2020part3) | 04/14/2020, 04/28/2020 | 03「不調」 |  |  | y |
+| 04 | Thrilled | FUN Scratch: [April 2020 - Part 3](https://pso2.com/news/scratch-tickets/funapril2020part3), [May 2020 - Part 1](https://pso2.com/news/scratch-tickets/funmay2020part1) | 04/28/2020, 05/05/2020 | 04「喜ぶ」 |  |  | y |
+| 05 | Angry | FUN Scratch: [May 2020 - Part 1](https://pso2.com/news/scratch-tickets/funmay2020part1), [May 2020 - Part 2](https://pso2.com/news/scratch-tickets/funmay2020part2) | 05/05/2020, 05/12/2020 | 05「怒る」 |  |  | y |
+| 06 | Sad | FUN Scratch: [May 2020 - Part 2](https://pso2.com/news/scratch-tickets/funmay2020part2), [May 2020 - Part 3](https://pso2.com/news/scratch-tickets/funmay2020part3) | 05/12/2020, 05/27/2020 | 06「悲しい」 |  |  | y |
+| 07 | High Spirits | FUN Scratch: [June 2020 - Part 1](https://pso2.com/news/scratch-tickets/funjune2020part1), [June 2020 - Part 2](https://pso2.com/news/scratch-tickets/funjune2020part2) | 06/03/2020, 06/10/2020 | 07「ウキウキ」 |  |  | y |
+| 08 | Fed Up | FUN Scratch: [June 2020 - Part 2](https://pso2.com/news/scratch-tickets/funjune2020part2), [June 2020 - Part 3](https://pso2.com/news/scratch-tickets/funjune2020part3) | 06/10/2020, 06/24/2020 | 08「呆れる」 |  |  | y |
+| 09 | Worried | FUN Scratch: [June 2020 - Part 3](https://pso2.com/news/scratch-tickets/funjune2020part3), [July 2020 - Part 1](https://pso2.com/news/scratch-tickets/funjuly2020part1) | 06/24/2020, 07/08/2020 | 09「悩む」 |  |  | y |
 | 10 |  |  |  |  |  |  |
 | 11 |  |  |  |  |  |  |
 | 12 |  |  |  |  |  |  |
 | 13 |  |  |  |  |  |  |
-| 14 |  |  |  |  |  |  |
+| 14 | Play Ball | FUN Scratch: [July 2020 - Part 1](https://pso2.com/news/scratch-tickets/funjuly2020part1) | 07/08/2020 | 14「ボール」 |  |  | y |
 | 15 |  |  |  |  |  |  |
 | 16 |  |  |  |  |  |  |
 | 17 |  |  |  |  |  |  |
 | 18 |  |  |  |  |  |  |
 | 19 |  |  |  |  |  |  |
 | 20 |  |  |  |  |  |  |
-| 21 |  |  |  |  |  |  |
-| 22 |  |  |  |  |  |  |
+| 21 | Pose 4 | AC Scratch: [Urban Lifestyle](https://pso2.com/news/scratch-tickets/urbanlifestyle) | 03/31/2020 | 21「ポーズ４」 |  |  | y |
+| 22 | Pose 5 | AC Scratch: SEGA Legacy | 06/10/2020 | 22「ポーズ５」 |  |  | y |
 | 23 |  |  |  |  |  |  |
 | 24 |  |  |  |  |  |  |
 | 25 |  |  |  |  |  |  |
 | 26 |  |  |  |  |  |  |
 | 27 |  |  |  |  |  |  |
-| 28 |  |  |  |  |  |  |
-| 29 |  |  |  |  |  |  |
+| 28 | Dance 5 | AC Scratch: Heroic Wanderer | 04/14/2020 | 28「ダンス５」 |  |  | y |
+| 29 | Sing | AC Scratch: Dark Omen | 05/12/2020 | 29「唄う」 |  |  | y |
 | 30 |  |  |  |  |  |  |
 | 31 |  |  |  |  |  |  |
 | 32 |  |  |  |  |  |  |
@@ -36,13 +38,13 @@
 | 34 |  |  |  |  |  |  |
 | 35 |  |  |  |  |  |  |
 | 36 |  |  |  |  |  |  |
-| 37 |  |  |  |  |  |  |
-| 38 |  |  |  |  |  |  |
+| 37 | Sit 3 | AC Scratch: Crimson Dawn | 04/28/2020 | 37「座る３」 |  |  | y |
+| 38 | Dance 6 | AC Scratch: Crimson Dawn | 04/28/2020 | 38「ダンス６」 |  |  | y |
 | 39 |  |  |  |  |  |  |
 | 40 |  |  |  |  |  |  |
-| 41 |  |  |  |  |  |  |
+| 41 | Swing Light 3 | AC Scratch: [Urban Lifestyle](https://pso2.com/news/scratch-tickets/urbanlifestyle) | 03/31/2020 | 41「ライトを振る３」 |  |  | y |
 | 42 |  |  |  |  |  |  |
-| 43 |  |  |  |  |  |  |
+| 43 | Dance 8 | AC Scratch: Career Line | 05/05/2020 | 43「ダンス８」 |  |  | y |
 | 44 |  |  |  |  |  |  |
 | 45 |  |  |  |  |  |  |
 | 46 |  |  |  |  |  |  |
@@ -53,10 +55,10 @@
 | 51 |  |  |  |  |  |  |
 | 52 |  |  |  |  |  |  |
 | 53 |  |  |  |  |  |  |
-| 54 |  |  |  |  |  |  |
+| 54 | Dance 9 | AC Scratch: Dark Omen, Virtual Stars | 05/12/2020, 05/19/2020 | 54「ダンス９」 |  |  | y |
 | 55 |  |  |  |  |  |  |
 | 56 |  |  |  |  |  |  |
-| 57 |  |  |  |  |  |  |
+| 57 | Dance 10 | AC Scratch: Military Line | 06/03/2020 | 57「ダンス１０」 |  |  | y |
 | 58 |  |  |  |  |  |  |
 | 59 |  |  |  |  |  |  |
 | 60 |  |  |  |  |  |  |
@@ -76,7 +78,7 @@
 | 74 |  |  |  |  |  |  |
 | 75 |  |  |  |  |  |  |
 | 76 |  |  |  |  |  |  |
-| 77 |  |  |  |  |  |  |
+| 77 | Visitation | AC Scratch: Silken Dreams | 07/08/2020 | 77「お参り」 |  |  | y |
 | 78 |  |  |  |  |  |  |
 | 79 |  |  |  |  |  |  |
 | 80 |  |  |  |  |  |  |
@@ -104,12 +106,12 @@
 | 102 |  |  |  |  |  |  |
 | 103 |  |  |  |  |  |  |
 | 104 |  |  |  |  |  |  |
-| 105 |  |  |  |  |  |  |
+| 105 | Headbang | AC Scratch: Chevalier Line | 06/24/2020 | 105「ヘッドバンギング」 |  |  | y |
 | 106 |  |  |  |  |  |  |
 | 107 |  |  |  |  |  |  |
 | 108 |  |  |  |  |  |  |
 | 109 |  |  |  |  |  |  |
-| 110 |  |  |  |  |  |  |
+| 110 | Dance 20 | AC Scratch: [Recruit Line](https://pso2.com/news/scratch-tickets/recruitline) | 03/17/2020 | 110「ダンス２０」 | AC Scratch: - | - | y |
 | 111 |  |  |  |  |  |  |
 | 112 |  |  |  |  |  |  |
 | 113 |  |  |  |  |  |  |
@@ -144,7 +146,7 @@
 | 142 |  |  |  |  |  |  |
 | 143 |  |  |  |  |  |  |
 | 144 |  |  |  |  |  |  |
-| 145 |  |  |  |  |  |  |
+| 145 | Dance 29 | AC Scratch: SEGA Legacy | 06/10/2020 | 145「ダンス２９」 |  |  | y |
 | 146 |  |  |  |  |  |  |
 | 147 |  |  |  |  |  |  |
 | 148 |  |  |  |  |  |  |
@@ -161,12 +163,12 @@
 | 159 |  |  |  |  |  |  |
 | 160 |  |  |  |  |  |  |
 | 161 |  |  |  |  |  |  |
-| 162 |  |  |  |  |  |  |
+| 162 | Kick 2 | AC Scratch: Military Line | 06/03/2020 | 162「キック２」 |  |  | y |
 | 163 |  |  |  |  |  |  |
 | 164 |  |  |  |  |  |  |
 | 165 |  |  |  |  |  |  |
-| 166 |  |  |  |  |  |  |
-| 167 |  |  |  |  |  |  |
+| 166 | Ready Stance 2 | AC Scratch: Virtual Stars | 05/19/2020 | 166「構える２」 |  |  | y |
+| 167 | Space Jump | AC Scratch: Crimson Dawn | 04/28/2020 | 167「Sジャンプ」 |  |  | y |
 | 168 |  |  |  |  |  |  |
 | 169 |  |  |  |  |  |  |
 | 170 |  |  |  |  |  |  |
@@ -194,7 +196,7 @@
 | 192 |  |  |  |  |  |  |
 | 193 |  |  |  |  |  |  |
 | 194 |  |  |  |  |  |  |
-| 195 |  |  |  |  |  |  |
+| 195 | Airplane | AC Scratch: [Urban Lifestyle](https://pso2.com/news/scratch-tickets/urbanlifestyle) | 03/31/2020 | 195「ぐるぐる」 |  |  | y |
 | 196 |  |  |  |  |  |  |
 | 197 |  |  |  |  |  |  |
 | 198 |  |  |  |  |  |  |
@@ -202,13 +204,13 @@
 | 200 |  |  |  |  |  |  |
 | 201 |  |  |  |  |  |  | 
 | 202 |  |  |  |  |  |  |
-| 203 |  |  |  |  |  |  |
+| 203 | Float | AC Scratch: Heroic Wanderer | 04/14/2020 | 203「浮遊」 |  |  | y |
 | 204 |  |  |  |  |  |  |
 | 205 |  |  |  |  |  |  |
 | 206 |  |  |  |  |  |  |
 | 207 |  |  |  |  |  |  |
-| 208 |  |  |  |  |  |  |
-| 209 |  |  |  |  |  |  |
+| 208 | ARKS Pose | AC Scratch: [Recruit Line](https://pso2.com/news/scratch-tickets/recruitline) | 03/17/2020 | 208「ＡＲＫＳポーズ」 | AC Scratch: - | - | y |
+| 209 | Wall Slam | AC Scratch: [Urban Lifestyle](https://pso2.com/news/scratch-tickets/urbanlifestyle) | 03/31/2020 | 209「壁ドン」 |  |  | y |
 | 210 |  |  |  |  |  |  |
 | 211 |  |  |  |  |  |  |
 | 212 |  |  |  |  |  |  |
@@ -224,24 +226,24 @@
 | 222 |  |  |  |  |  |  |
 | 223 |  |  |  |  |  |  |
 | 224 |  |  |  |  |  |  |
-| 225 |  |  |  |  |  |  |
+| 225 | Gift Box | AC Scratch: Career Line | 05/05/2020 | 225「プレゼントボックス」 |  |  | y |
 | 226 |  |  |  |  |  |  |
 | 227 |  |  |  |  |  |  |
-| 228 |  |  |  |  |  |  |
+| 228 | Air Slash | AC Scratch: Heroic Wanderer | 04/14/2020 | 228「エア居合」 |  |  | y |
 | 229 |  |  |  |  |  |  |
 | 230 |  |  |  |  |  |  |
 | 231 |  |  |  |  |  |  |
 | 232 |  |  |  |  |  |  |
 | 233 |  |  |  |  |  |  |
 | 234 |  |  |  |  |  |  |
-| 235 |  |  |  |  |  |  |
-| 236 |  |  |  |  |  |  |
-| 237 |  |  |  |  |  |  |
+| 235 | Sortie | AC Scratch: Chevalier Line | 06/24/2020 | 235「出撃」 |  |  | y |
+| 236 | Awakening | AC Scratch: SEGA Legacy | 06/10/2020 | 236「覚醒」 |  |  | y |
+| 237 | Bouquet | FUN Scratch: [May 2020 - Part 3](https://pso2.com/news/scratch-tickets/funmay2020part3), [June 2020 - Part 1](https://pso2.com/news/scratch-tickets/funjune2020part1) | 05/27/2020, 06/03/2020 | 237「花束」 |  |  | y |
 | 238 |  |  |  |  |  |  |
 | 239 |  |  |  |  |  |  |
 | 240 |  |  |  |  |  |  |
 | 241 |  |  |  |  |  |  |
-| 242 |  |  |  |  |  |  |
+| 242 | Have A Seat | AC Scratch: Dark Omen | 05/12/2020 | 242「腰掛ける」 |  |  | y |
 | 243 |  |  |  |  |  |  |
 | 244 |  |  |  |  |  |  |
 | 245 |  |  |  |  |  |  |
@@ -252,10 +254,10 @@
 | 250 |  |  |  |  |  |  |
 | 251 |  |  |  |  |  |  |
 | 252 |  |  |  |  |  |  |
-| 253 |  |  |  |  |  |  |
+| 253 | Pull Out Camera 2 | AC Scratch: Career Line | 05/05/2020 | 253「カメラを構える２」 |  |  | JP only (?) |
 | 254 |  |  |  |  |  |  |
 | 255 |  |  |  |  |  |  |
-| 256 |  |  |  |  |  |  |
+| 256 | Cheer 1 | AC Scratch: Crimson Dawn | 04/28/2020 | 256「声援１」 |  |  | n |
 | 257 |  |  |  |  |  |  |
 | 258 |  |  |  |  |  |  |
 | 259 |  |  |  |  |  |  |
@@ -272,7 +274,7 @@
 | 270 |  |  |  |  |  |  |
 | 271 |  |  |  |  |  |  |
 | 272 |  |  |  |  |  |  |
-| 273 |  |  |  |  |  |  |
+| 273 | Operating Terminal 2 | AC Scratch: [Recruit Line](https://pso2.com/news/scratch-tickets/recruitline) | 03/17/2020 |  273「端末操作２」| AC Scratch: - | - | y |
 | 274 |  |  |  |  |  |  |
 | 275 |  |  |  |  |  |  |
 | 276 |  |  |  |  |  |  |
@@ -289,10 +291,10 @@
 | 287 |  |  |  |  |  |  |
 | 288 |  |  |  |  |  |  |
 | 289 |  |  |  |  |  |  |
-| 290 |  |  |  |  |  |  |
+| 290 | Ready Firearm | AC Scratch: Career Line | 05/05/2020 | 290「銃を構える」 |  |  | y |
 | 291 |  |  |  |  |  |  |
 | 292 |  |  |  |  |  |  |
-| 293 |  |  |  |  |  |  |
+| 293 | Impromptu Tea Room | AC Scratch: Heroic Wanderer | 04/14/2020 | 293「どこでもお茶屋」 |  |  | y |
 | 294 |  |  |  |  |  |  |
 | 295 |  |  |  |  |  |  |
 | 296 |  |  |  |  |  |  |
@@ -330,13 +332,13 @@
 | 328 |  |  |  |  |  |  |
 | 329 |  |  |  |  |  |  |
 | 330 |  |  |  |  |  |  |
-| 331 |  |  |  |  |  |  |
+| 331 | Pole Dance | AC Scratch: Career Line | 05/05/2020 | 331「ポールダンス」 |  |  | y |
 | 332 |  |  |  |  |  |  |
 | 333 |  |  |  |  |  |  |
 | 334 |  |  |  |  |  |  |
 | 335 |  |  |  |  |  |  |
 | 336 |  |  |  |  |  |  |
-| 337 |  |  |  |  |  |  |
+| 337 | Crab Walk | AC Scratch: SEGA Legacy | 06/10/2020 | 337「かさかさ」 |  |  | y |
 | 338 |  |  |  |  |  |  |
 | 339 |  |  |  |  |  |  |
 | 340 |  |  |  |  |  |  |
@@ -348,17 +350,17 @@
 | 346 |  |  |  |  |  |  |
 | 347 |  |  |  |  |  |  |
 | 348 |  |  |  |  |  |  |
-| 349 |  |  |  |  |  |  |
+| 349 | Dark Falz Warp | SG Scratch: Fallen Heroes | 07/15/2020 | 349「ＤＦワープ」 |  |  | n |
 | 350 |  |  |  |  |  |  |
-| 351 |  |  |  |  |  |  |
+| 351 | Dance 47 | AC Scratch: Silken Dreams | 07/08/2020 | 351「ダンス４７」 |  |  | y |
 | 352 |  |  |  |  |  |  |
-| 353 |  |  |  |  |  |  |
+| 353 | On Standby 4 | AC Scratch: [Recruit Line](https://pso2.com/news/scratch-tickets/recruitline) | 03/17/2020 | 353「待機中４」 | AC Scratch: - | - | y |
 | 354 |  |  |  |  |  |  |
-| 355 |  |  |  |  |  |  |
+| 355 | On Standby 5 | AC Scratch: Dark Omen | 05/12/2020 | 355「待機中５」 |  |  | y |
 | 356 |  |  |  |  |  |  |
-| 357 |  |  |  |  |  |  |
+| 357 | “Rock on!” | AC Scratch: Military Line | 06/03/2020 | 357「クレイジー」 |  |  | y |
 | 358 |  |  |  |  |  |  |
-| 359 |  |  |  |  |  |  |
+| 359 | On Standby 6 | AC Scratch: Oracle Celebrations | 05/27/2020 | 359「待機中６」 |  |  | y |
 | 360 |  |  |  |  |  |  |
 | 361 |  |  |  |  |  |  |
 | 362 |  |  |  |  |  |  |
@@ -382,7 +384,7 @@
 | 380 |  |  |  |  |  |  |
 | 381 |  |  |  |  |  |  |
 | 382 |  |  |  |  |  |  |
-| 383 |  |  |  |  |  |  |
+| 383 | Rhythm | AC Scratch: Virtual Stars | 05/19/2020 | 383「リズム」 |  |  | y |
 | 384 |  |  |  |  |  |  |
 | 385 |  |  |  |  |  |  |
 | 386 |  |  |  |  |  |  |
@@ -390,7 +392,7 @@
 | 388 |  |  |  |  |  |  |
 | 389 |  |  |  |  |  |  |
 | 390 |  |  |  |  |  |  |
-| 391 |  |  |  |  |  |  |
+| 391 | Rapper | AC Scratch: Virtual Stars | 05/19/2020 | 391「ラッパー」 |  |  | y |
 | 392 |  |  |  |  |  |  |
 | 393 |  |  |  |  |  |  |
 | 394 |  |  |  |  |  |  |
@@ -422,11 +424,11 @@
 | 420 |  |  |  |  |  |  |
 | 421 |  |  |  |  |  |  |
 | 422 |  |  |  |  |  |  |
-| 423 |  |  |  |  |  |  |
+| 423 | Umbrella Dance | AC Scratch: Oracle Celebrations | 05/27/2020 | 423「傘ダンス」 |  |  | y |
 | 424 |  |  |  |  |  |  |
 | 425 |  |  |  |  |  |  |
-| 426 |  |  |  |  |  |  |
-| 427 |  |  |  |  |  |  |
+| 426 | Wedding Pose | AC Scratch: Oracle Celebrations | 05/27/2020 | 426「ウェディングポーズ」 |  |  | y |
+| 427 | Down the Aisle | AC Scratch: Oracle Celebrations | 05/27/2020 | 427「バージンロード」 |  |  | y |
 | 428 |  |  |  |  |  |  |
 | 429 |  |  |  |  |  |  |
 | 430 |  |  |  |  |  |  |
@@ -445,16 +447,16 @@
 | 443 |  |  |  |  |  |  |
 | 444 |  |  |  |  |  |  |
 | 445 |  |  |  |  |  |  |
-| 446 |  |  |  |  |  |  |
+| 446 | Ready Weapon | AC Scratch: Military Line | 06/03/2020 | 446「武器構え」 |  |  | y |
 | 447 |  |  |  |  |  |  |
 | 448 |  |  |  |  |  |  |
 | 449 |  |  |  |  |  |  |
 | 450 |  |  |  |  |  |  |
 | 451 |  |  |  |  |  |  |
-| 452 |  |  |  |  |  |  |
+| 452 | Chair Dance | AC Scratch: Chevalier Line | 06/24/2020 | 452「チェアダンス」 |  |  | y |
 | 453 |  |  |  |  |  |  |
 | 454 |  |  |  |  |  |  |
-| 455 |  |  |  |  |  |  |
+| 455 | Sealed & Released | AC Scratch: Chevalier Line | 06/24/2020 | 455「封印と解放」 |  |  | y |
 | 456 |  |  |  |  |  |  |
 | 457 |  |  |  |  |  |  |
 | 458 |  |  |  |  |  |  |
@@ -509,12 +511,12 @@
 | 507 |  |  |  |  |  |  |
 | 508 |  |  |  |  |  |  |
 | 509 |  |  |  |  |  |  |
-| 510 |  |  |  |  |  |  |
-| 511 |  |  |  |  |  |  |
-| 512 |  |  |  |  |  |  |
+| 510 | Konosuba 1 | AC Scratch: Blessed World | 07/01/2020 | 510「このすば1」 |  |  | y |
+| 511 | Konosuba 2 | AC Scratch: Blessed World | 07/01/2020 | 511「このすば2」 |  |  | y |
+| 512 | Konosuba 3 | AC Scratch: Blessed World | 07/01/2020 | 512「このすば3」 |  |  | y |
 | 513 |  |  |  |  |  |  |
 | 514 |  |  |  |  |  |  |
-| 515 |  |  |  |  |  |  |
+| 515 | Flight Pose | AC Scratch: Crimson Dawn | 04/28/2020 | 515「飛行ポーズ」 |  |  | y |
 | 516 |  |  |  |  |  |  |
 | 517 |  |  |  |  |  |  |
 | 518 |  |  |  |  |  |  |
@@ -524,7 +526,7 @@
 | 522 |  |  |  |  |  |  |
 | 523 |  |  |  |  |  |  |
 | 524 |  |  |  |  |  |  |
-| 525 |  |  |  |  |  |  |
+| 525 | Merry-Go-Round | AC Scratch: Silken Dreams | 07/08/2020 | 525「メリーゴーランド」 |  |  | y |
 | 526 |  |  |  |  |  |  |
 | 527 |  |  |  |  |  |  |
 | 528 |  |  |  |  |  |  |
@@ -538,7 +540,7 @@
 | 536 |  |  |  |  |  |  |
 | 537 |  |  |  |  |  |  |
 | 538 |  |  |  |  |  |  |
-| 539 |  |  |  |  |  |  |
+| 539 | Kick 3 | AC Scratch: Silken Dreams | 07/08/2020 | 539「キック3」 |  |  | y |
 | 540 |  |  |  |  |  |  |
 | 541 |  |  |  |  |  |  |
 | 542 |  |  |  |  |  |  |
@@ -560,9 +562,9 @@
 | 558 |  |  |  |  |  |  |
 | 559 |  |  |  |  |  |  |
 | 560 |  |  |  |  |  |  |
-| 561 |  |  |  |  |  |  |
-| 562 |  |  |  |  |  |  |
-| 563 |  |  |  |  |  |  |
+| 561 | Matoi Pose 1 | SG Scratch: Fallen Heroes | 07/15/2020 | 561「マトイポーズ1」 |  |  | n |
+| 562 | Matoi Pose 2 | SG Scratch: Fallen Heroes | 07/15/2020 | 562「マトイポーズ2」 |  |  | n |
+| 563 | Matoi Pose 3 | SG Scratch: Fallen Heroes | 07/15/2020 | 563「マトイポーズ3」 |  |  | n |
 | 564 |  |  |  |  |  |  |
 | 565 |  |  |  |  |  |  |
 | 566 |  |  |  |  |  |  |
